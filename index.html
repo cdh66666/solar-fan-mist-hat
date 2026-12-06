@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>太阳能风扇加湿帽 · 项目方案</title>
+<style>
+:root {
+  --bg: #f5f6f8;
+  --card: #ffffff;
+  --ink: #111827;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --accent: #0f4c81;
+  --accent-soft: #eef5fc;
+  --warm: #d95d2b;
+  --ok: #15803d;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 36px 24px 56px; }
+.hero-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 18px; }
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+h1 { margin: 0; font-size: 36px; line-height: 1.15; letter-spacing: -0.02em; font-weight: 800; color: var(--ink); }
+.sub { margin: 8px 0 0; font-size: 16px; color: var(--muted); }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; font-size: 13px; font-weight: 600; color: var(--ink); }
+.pill.hi { background: var(--accent); border-color: var(--accent); color: #fff; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; box-shadow: 0 2px 12px rgba(17,24,39,0.04); }
+.hero-stage { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #f5f6f8; }
+.hero-stage img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hero-stage svg.overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.concept-tag { position: absolute; right: 16px; bottom: 14px; background: rgba(17,24,39,0.72); color: #fff; font-size: 11px; padding: 4px 10px; border-radius: 999px; backdrop-filter: blur(6px); }
+.sec-title { margin: 32px 0 14px; font-size: 20px; font-weight: 800; color: var(--ink); display: flex; align-items: center; gap: 10px; }
+.sec-title span.bar { width: 4px; height: 20px; border-radius: 2px; background: var(--accent); display: inline-block; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.grid-2 { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 18px; }
+.zoom-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; border-bottom: 1px solid var(--line); }
+.zoom-body { padding: 14px 16px; }
+.zoom-body b { display: block; font-size: 15px; margin-bottom: 4px; color: var(--ink); }
+.zoom-body p { margin: 0; font-size: 13px; line-height: 1.55; color: var(--muted); }
+.pad { padding: 20px 22px; }
+.kv-list { display: grid; gap: 10px; }
+.kv { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 8px; border-bottom: 1px dashed var(--line); font-size: 14px; }
+.kv:last-child { border-bottom: none; padding-bottom: 0; }
+.kv .k { color: var(--muted); }
+.kv .v { font-weight: 700; color: var(--ink); text-align: right; }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th { text-align: left; background: #f8fafc; color: var(--muted); font-weight: 700; font-size: 12px; padding: 11px 14px; border-bottom: 1px solid var(--line); }
+td { padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.5; }
+tr:last-child td { border-bottom: none; }
+td.strong { font-weight: 700; color: var(--ink); white-space: nowrap; }
+.stage-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.stage-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.stage-card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; }
+.stage-num { font-size: 12px; font-weight: 800; color: var(--accent); background: var(--accent-soft); display: inline-block; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
+.stage-card h3 { margin: 0 0 6px; font-size: 16px; font-weight: 700; }
+.stage-card ul { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.65; color: #374151; }
+.stage-check { margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--line); font-size: 12.5px; color: var(--ok); font-weight: 600; }
+.safe-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.safe-item { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 14px; padding: 14px 16px; }
+.safe-item.warn { border-left-color: var(--warm); }
+.safe-item b { display: block; font-size: 14px; margin-bottom: 4px; }
+.safe-item p { margin: 0; font-size: 13px; line-height: 1.55; color: var(--muted); }
+.footer-bar { margin-top: 28px; background: linear-gradient(120deg, #0f2942, #1d4e78); color: #fff; border-radius: 18px; padding: 22px 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.footer-bar .left { font-size: 14px; line-height: 1.65; opacity: 0.94; }
+.footer-bar .left b { font-size: 18px; display: block; margin-bottom: 2px; }
+.footer-bar .right { text-align: right; }
+.footer-bar .price { font-size: 36px; font-weight: 800; color: #ffd166; line-height: 1.1; }
+.footer-bar .note { font-size: 12px; opacity: 0.8; margin-top: 4px; }
+@media (max-width: 820px) {
+  .wrap { padding: 20px 14px 36px; }
+  h1 { font-size: 26px; }
+  .grid-3, .grid-2, .stage-grid, .stage-grid.cols-3, .safe-grid { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: #fff; }
+  .wrap { max-width: 100%; padding: 12px 16px; }
+  .card, .stage-card, .safe-item { break-inside: avoid; box-shadow: none; }
+  .sec-title { break-after: avoid; margin-top: 20px; }
+  .footer-bar { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero-head">
+    <div>
+      <div class="eyebrow">项目方案 01 · 圣诞假期前交付</div>
+      <h1>太阳能风扇加湿帽</h1>
+      <p class="sub">帽顶柔性光伏 + 前檐微风细雾 + 帽后可拆控制盒 · 6 小时动手做出可戴可测样机</p>
+    </div>
+    <div class="pills"><span class="pill hi">6 小时课程</span><span class="pill hi">¥4,000 全包</span><span class="pill">圣诞假期前备妥</span></div>
+  </div>
+
+  <div class="card">
+    <div class="hero-stage">
+      <img src="img/hero.jpg" alt="太阳能风扇加湿帽">
+      <svg class="overlay" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+        
+    <g>
+      <polyline points="720,230 328,150 310,150" fill="none" stroke="#0f4c81" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="720" cy="230" r="6" fill="#fff" stroke="#0f4c81" stroke-width="3"/>
+      <rect x="94" y="126" width="216" height="48" rx="10" fill="rgba(255,255,255,0.93)" stroke="rgba(15,76,129,0.22)" stroke-width="1.2"/>
+      <text x="302" y="146" text-anchor="end" font-size="16" font-weight="700" fill="#111827">① 柔性太阳能板</text>
+      <text x="302" y="165" text-anchor="end" font-size="12.5" fill="#4b5563">帽顶曲面贴合 · 强光直驱/补电</text>
+    </g>
+    <g>
+      <polyline points="575,455 308,355 290,355" fill="none" stroke="#0f4c81" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="575" cy="455" r="6" fill="#fff" stroke="#0f4c81" stroke-width="3"/>
+      <rect x="110" y="331" width="180" height="48" rx="10" fill="rgba(255,255,255,0.93)" stroke="rgba(15,76,129,0.22)" stroke-width="1.2"/>
+      <text x="282" y="351" text-anchor="end" font-size="16" font-weight="700" fill="#111827">② 微型静音风扇</text>
+      <text x="282" y="370" text-anchor="end" font-size="12.5" fill="#4b5563">前檐下吹散热 · 防护格栅</text>
+    </g>
+    <g>
+      <polyline points="510,515 308,560 290,560" fill="none" stroke="#0f4c81" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="510" cy="515" r="6" fill="#fff" stroke="#0f4c81" stroke-width="3"/>
+      <rect x="66" y="536" width="224" height="48" rx="10" fill="rgba(255,255,255,0.93)" stroke="rgba(15,76,129,0.22)" stroke-width="1.2"/>
+      <text x="282" y="556" text-anchor="end" font-size="16" font-weight="700" fill="#111827">③ 超声波雾化头+水囊</text>
+      <text x="282" y="575" text-anchor="end" font-size="12.5" fill="#4b5563">微孔细雾降温 · 封闭防漏</text>
+    </g>
+    <g>
+      <polyline points="1105,425 1282,260 1300,260" fill="none" stroke="#d95d2b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="1105" cy="425" r="6" fill="#fff" stroke="#d95d2b" stroke-width="3"/>
+      <rect x="1300" y="236" width="260" height="48" rx="10" fill="rgba(255,255,255,0.93)" stroke="rgba(15,76,129,0.22)" stroke-width="1.2"/>
+      <text x="1308" y="256" text-anchor="start" font-size="16" font-weight="700" fill="#111827">④ 帽后可拆控制盒（示意）</text>
+      <text x="1308" y="275" text-anchor="start" font-size="12.5" fill="#4b5563">5V 稳压 · 供电切换 · 独立按键</text>
+    </g>
+    <g>
+      <polyline points="1060,775 1282,735 1300,735" fill="none" stroke="#0f4c81" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="1060" cy="775" r="6" fill="#fff" stroke="#0f4c81" stroke-width="3"/>
+      <rect x="1300" y="711" width="278" height="48" rx="10" fill="rgba(255,255,255,0.93)" stroke="rgba(15,76,129,0.22)" stroke-width="1.2"/>
+      <text x="1308" y="731" text-anchor="start" font-size="16" font-weight="700" fill="#111827">⑤ 5V 备用电源（放衣袋）</text>
+      <text x="1308" y="750" text-anchor="start" font-size="12.5" fill="#4b5563">帽后单根快拆线 · 远离前檐湿区</text>
+    </g>
+      </svg>
+      <span class="concept-tag">概念效果图 · 实机以课堂试装为准</span>
+    </div>
+  </div>
+
+  <div class="sec-title"><span class="bar"></span>关键结构细节</div>
+  <div class="grid-3">
+      <div class="card zoom-card">
+        <img src="img/detail_1.jpg" alt="帽顶曲面柔性光伏">
+        <div class="zoom-body"><b>帽顶曲面柔性光伏</b><p>贴合帽顶弧面固定，配防反灌二极管接入控制盒，强日照下可直接驱动或辅助供电。</p></div>
+      </div>
+      <div class="card zoom-card">
+        <img src="img/detail_2.jpg" alt="前檐微风 + 微孔雾化">
+        <div class="zoom-body"><b>前檐微风 + 微孔雾化</b><p>微型风扇与封闭水囊雾化头并列于前檐下侧，气流将细雾柔和带向面部，不直吹眼睛。</p></div>
+      </div>
+      <div class="card zoom-card">
+        <img src="img/detail_3.jpg" alt="帽后可拆控制盒 + 快拆线">
+        <div class="zoom-body"><b>帽后可拆控制盒 + 快拆线</b><p>稳压与开关集中置于帽后外侧薄盒，单根快拆线连衣袋 5V 电源，避免头部后坠与受潮。</p></div>
+      </div></div>
+
+  <div class="sec-title"><span class="bar"></span>工作原理与核心参数</div>
+  <div class="grid-2">
+    <div class="card pad">
+<svg viewBox="0 0 600 250" width="100%" style="display:block">
+  <defs><marker id="ar1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#0f4c81"/></marker></defs>
+  <text x="10" y="22" font-size="15" font-weight="700" fill="#111827">双路供电与干湿分区（帽后控制盒与前檐湿区物理隔离）</text>
+  <rect x="16" y="48" width="145" height="58" rx="12" fill="#eef5fc" stroke="#0f4c81" stroke-width="1.5"/>
+  <text x="88" y="73" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f4c81">帽顶柔性太阳能</text>
+  <text x="88" y="92" text-anchor="middle" font-size="11.5" fill="#4b5563">5–6V · 防反灌二极管</text>
+  <rect x="16" y="146" width="145" height="58" rx="12" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="88" y="171" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">衣袋 5V 备用电源</text>
+  <text x="88" y="190" text-anchor="middle" font-size="11.5" fill="#4b5563">单根快拆 USB 线接入</text>
+  <rect x="218" y="88" width="160" height="78" rx="14" fill="#fff7ed" stroke="#d95d2b" stroke-width="2"/>
+  <text x="298" y="116" text-anchor="middle" font-size="14" font-weight="700" fill="#d95d2b">帽后可拆薄控制盒</text>
+  <text x="298" y="136" text-anchor="middle" font-size="11.5" fill="#4b5563">5V 稳压 + 拨动切换</text>
+  <text x="298" y="153" text-anchor="middle" font-size="11.5" fill="#4b5563">风扇 / 加湿双独立按键</text>
+  <rect x="432" y="48" width="152" height="58" rx="12" fill="#ecfdf5" stroke="#15803d" stroke-width="1.5"/>
+  <text x="508" y="73" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803d">前檐微型风扇</text>
+  <text x="508" y="92" text-anchor="middle" font-size="11.5" fill="#4b5563">5V 静音轴流 · 下吹</text>
+  <rect x="432" y="146" width="152" height="58" rx="12" fill="#ecfdf5" stroke="#15803d" stroke-width="1.5"/>
+  <text x="508" y="171" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803d">微孔雾化加湿头</text>
+  <text x="508" y="190" text-anchor="middle" font-size="11.5" fill="#4b5563">108 kHz 雾化片 + 棉芯</text>
+  <path d="M161,77 L214,112" fill="none" stroke="#0f4c81" stroke-width="2" marker-end="url(#ar1)"/>
+  <path d="M161,175 L214,142" fill="none" stroke="#0f4c81" stroke-width="2" marker-end="url(#ar1)"/>
+  <path d="M378,112 L428,77" fill="none" stroke="#0f4c81" stroke-width="2" marker-end="url(#ar1)"/>
+  <path d="M378,142 L428,175" fill="none" stroke="#0f4c81" stroke-width="2" marker-end="url(#ar1)"/>
+  <text x="300" y="234" text-anchor="middle" font-size="12" fill="#6b7280">注：室外强光可由太阳能供电；阴天/室内拨至 5V 备用电源，保障课堂稳定演示</text>
+</svg>
+</div>
+    <div class="card pad"><div class="kv-list"><div class="kv"><span class="k">课程总时长</span><span class="v">6 小时（3×2h 或 2×3h）</span></div><div class="kv"><span class="k">项目全包报价</span><span class="v">¥4,000（含材料、备料试装、授课）</span></div><div class="kv"><span class="k">交付节点</span><span class="v">圣诞假期开课前完成备料与首套试装</span></div><div class="kv"><span class="k">供电策略</span><span class="v">柔性太阳能 + 衣袋 5V 备用电源双路切换</span></div><div class="kv"><span class="k">干湿隔离</span><span class="v">控制盒后置可拆，与前檐雾化湿区分离</span></div><div class="kv"><span class="k">核心实测项</span><span class="v">带载压降、连续喷雾防凝露、快拆走线</span></div></div></div>
+  </div>
+
+  <div class="sec-title"><span class="bar"></span>核心硬件与物料选型</div>
+  <div class="card">
+    <table>
+      <thead><tr><th>模块</th><th>推荐选型</th><th>主要作用</th><th>实装边界</th></tr></thead>
+      <tbody><tr><td class='strong'>柔性太阳能板</td><td>单晶硅柔性片 5–6V / 2–3W（可微弯）</td><td>户外采光供电</td><td>需试装实测晴天/阴天带载电流，不保证室内直驱</td></tr><tr><td class='strong'>微风 + 雾化模块</td><td>5V 3010 静音风扇 + 108 kHz 微孔雾化套件 + 迷你封闭水囊</td><td>降温送风与细雾加湿</td><td>加装防护格栅与棉芯防漏，防凝露滴入电路</td></tr><tr><td class='strong'>帽后控制盒</td><td>3D 打印薄壳 + 5V 稳压 + 拨动切换开关 + 双按键</td><td>干区集中控制与双路切换</td><td>魔术贴/卡扣可拆，方便清洗帽体与更换备件</td></tr><tr><td class='strong'>备用电源与线材</td><td>通用 5V 迷你移动电源（衣袋）+ 编织 USB-C 快拆线</td><td>室内/阴天稳定续航</td><td>电源留衣袋减轻头重；若需上帽须先实测重量与平衡</td></tr><tr><td class='strong'>帽体与辅材</td><td>透气运动鸭舌帽 + 防水硅胶线 + 扎带/热缩管</td><td>穿戴载体与走线隐藏</td><td>线缆沿帽檐内侧暗走，不硌头皮、不挡视线</td></tr></tbody>
+    </table>
+  </div>
+
+  <div class="sec-title"><span class="bar"></span>课程大纲与阶段验收</div>
+  <div class="stage-grid cols-3">
+      <div class="stage-card">
+        <span class="stage-num">第 1 节 · 2 小时</span>
+        <h3>结构布局与干湿隔离装配</h3>
+        <ul><li>认识整机模块，确认前檐湿区（风扇+雾化）与帽后干区（控制盒）分区</li><li>固定帽顶柔性太阳能板与前檐风扇/水囊支架</li><li>沿帽体隐藏布线并装好帽后快拆接口</li></ul>
+        <div class="stage-check">验收：佩戴稳固、不挡视线，风扇叶片无刮擦，水囊倒置不漏水</div>
+      </div>
+      <div class="stage-card">
+        <span class="stage-num">第 2 节 · 2 小时</span>
+        <h3>双路供电电路与控制盒接线</h3>
+        <ul><li>连接防反灌二极管、5V 稳压与电源切换开关</li><li>完成风扇、雾化片双路独立按键接线与绝缘封装</li><li>万用表核对正负极与空载电压，再接入 5V 备用电源通电</li></ul>
+        <div class="stage-check">验收：两路开关独立启停正常，切换供电无短路、无异常发热</div>
+      </div>
+      <div class="stage-card">
+        <span class="stage-num">第 3 节 · 2 小时</span>
+        <h3>实测对比与成品演示</h3>
+        <ul><li>分别在强光/室内测太阳能与备用电源两路带载电压与喷雾状态</li><li>连续运行 10 分钟检查前檐凝露与控制盒温升</li><li>整理一页使用说明，完成穿戴实测展示</li></ul>
+        <div class="stage-check">验收：风雾同时稳定工作，快拆拔插顺畅，能讲清双路供电原理</div>
+      </div></div>
+
+  <div class="sec-title"><span class="bar"></span>安全边界与验收标准</div>
+  <div class="safe-grid">
+      <div class="safe-item">
+        <b>干湿物理隔离</b>
+        <p>所有电路与按键置于帽后控制盒，前檐仅留密封引线；通电前必查绝缘与水囊密封。</p>
+      </div>
+      <div class="safe-item">
+        <b>防夹发与防误触</b>
+        <p>前檐微型风扇必装细密防护网，边缘圆角打磨，避免头发或手指卷入。</p>
+      </div>
+      <div class="safe-item warn">
+        <b>真实功耗边界</b>
+        <p>实测区分强光光伏直驱与室内 5V 备用供电，不做夸大续航承诺；试装未验重量前不把电池硬塞帽内。</p>
+      </div></div>
+
+  <div class="footer-bar">
+    <div class="left"><b>太阳能风扇加湿帽 · 6 小时全包项目方案</b>含全套物料、圣诞前备料试装及 6 小时 1 对 1 实操授课，开课即可动手成机。</div>
+    <div class="right">
+      <div class="price">¥4,000</div>
+      <div class="note">全包价 · 6h 课程 · 圣诞假期前完成备料</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
