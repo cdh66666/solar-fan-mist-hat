@@ -26,6 +26,10 @@ h1 { margin: 0; font-size: 36px; line-height: 1.15; letter-spacing: -0.02em; fon
 .pills { display: flex; flex-wrap: wrap; gap: 8px; }
 .pill { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; font-size: 13px; font-weight: 600; color: var(--ink); }
 .pill.hi { background: var(--accent); border-color: var(--accent); color: #fff; }
+.pill.dl { background: #111827; border-color: #111827; color: #fff; text-decoration: none; cursor: pointer; }
+.pill.dl:hover { opacity: 0.9; }
+.legend-strip { display: flex; flex-wrap: wrap; gap: 8px 16px; padding: 14px 18px; border-top: 1px solid var(--line); background: #fafbfc; font-size: 13px; line-height: 1.5; color: #374151; }
+.legend-strip span b { color: var(--accent); margin-right: 4px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; box-shadow: 0 2px 12px rgba(17,24,39,0.04); }
 .hero-stage { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #f5f6f8; }
 .hero-stage img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -75,6 +79,7 @@ td.strong { font-weight: 700; color: var(--ink); white-space: nowrap; }
 }
 @media print {
   body { background: #fff; }
+  .pill.dl { display: none; }
   .wrap { max-width: 100%; padding: 12px 16px; }
   .card, .stage-card, .safe-item { break-inside: avoid; box-shadow: none; }
   .sec-title { break-after: avoid; margin-top: 20px; }
@@ -90,7 +95,7 @@ td.strong { font-weight: 700; color: var(--ink); white-space: nowrap; }
       <h1>太阳能风扇加湿帽</h1>
       <p class="sub">帽顶柔性光伏 + 前檐微风细雾 + 帽后可拆控制盒 · 6 小时动手做出可戴可测样机</p>
     </div>
-    <div class="pills"><span class="pill hi">6 小时课程</span><span class="pill hi">¥4,000 全包</span><span class="pill">圣诞假期前备妥</span></div>
+    <div class="pills"><span class="pill hi">6 小时课程</span><span class="pill hi">¥4,000 全包</span><span class="pill">圣诞假期前备妥</span><a class="pill dl" href="solar-fan-mist-hat.pdf" download>下载 PDF</a></div>
   </div>
 
   <div class="card">
@@ -101,9 +106,9 @@ td.strong { font-weight: 700; color: var(--ink); white-space: nowrap; }
     <g>
       <polyline points="720,230 328,150 310,150" fill="none" stroke="#0f4c81" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="720" cy="230" r="6" fill="#fff" stroke="#0f4c81" stroke-width="3"/>
-      <rect x="94" y="126" width="216" height="48" rx="10" fill="rgba(255,255,255,0.93)" stroke="rgba(15,76,129,0.22)" stroke-width="1.2"/>
+      <rect x="82" y="126" width="228" height="48" rx="10" fill="rgba(255,255,255,0.93)" stroke="rgba(15,76,129,0.22)" stroke-width="1.2"/>
       <text x="302" y="146" text-anchor="end" font-size="16" font-weight="700" fill="#111827">① 柔性太阳能板</text>
-      <text x="302" y="165" text-anchor="end" font-size="12.5" fill="#4b5563">帽顶曲面贴合 · 强光直驱/补电</text>
+      <text x="302" y="165" text-anchor="end" font-size="12.5" fill="#4b5563">帽顶曲面贴合 · 强光带载试装后测</text>
     </g>
     <g>
       <polyline points="575,455 308,355 290,355" fill="none" stroke="#0f4c81" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -136,13 +141,14 @@ td.strong { font-weight: 700; color: var(--ink); white-space: nowrap; }
       </svg>
       <span class="concept-tag">概念效果图 · 实机以课堂试装为准</span>
     </div>
+    <div class="legend-strip"><span><b>①</b>柔性太阳能板（强光下是否能独立带负载，试装后测）</span><span><b>②</b>微型静音风扇（前檐下吹 + 防护格栅）</span><span><b>③</b>超声波雾化头 + 封闭水囊（微孔细雾防漏）</span><span><b>④</b>帽后可拆控制盒（5V 稳压、供电切换、独立按键）</span><span><b>⑤</b>衣袋 5V 备用电源（帽后单根快拆线接入）</span></div>
   </div>
 
   <div class="sec-title"><span class="bar"></span>关键结构细节</div>
   <div class="grid-3">
       <div class="card zoom-card">
         <img src="img/detail_1.jpg" alt="帽顶曲面柔性光伏">
-        <div class="zoom-body"><b>帽顶曲面柔性光伏</b><p>贴合帽顶弧面固定，配防反灌二极管接入控制盒，强日照下可直接驱动或辅助供电。</p></div>
+        <div class="zoom-body"><b>帽顶曲面柔性光伏</b><p>贴合帽顶弧面固定，配防反灌二极管接入控制盒；强光下是否能独立带负载，试装后实测确认。</p></div>
       </div>
       <div class="card zoom-card">
         <img src="img/detail_2.jpg" alt="前檐微风 + 微孔雾化">
